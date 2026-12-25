@@ -1,0 +1,182 @@
+/* Ô Mưa Phùn - kiểu của trang chủ */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Mulish, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1c2a36;
+  background-color: #f4f7fa;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Quicksand, Arial, sans-serif;
+  color: #1f5f8b;
+}
+
+a {
+  text-decoration: none;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #d3dde6;
+  background-color: #ffffff;
+}
+
+.logo {
+  font-family: Quicksand, Arial, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #1f5f8b;
+}
+
+.main-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.main-nav a {
+  font-weight: 700;
+  text-decoration: none;
+  color: #1f5f8b;
+}
+
+.shop-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-form label {
+  font-weight: 700;
+  color: #1c2a36;
+}
+
+.search-form input {
+  padding: 6px 12px;
+  border: 1px solid #d3dde6;
+  border-radius: 6px;
+  font-family: Mulish, Arial, sans-serif;
+  font-size: 1rem;
+  color: #1c2a36;
+  background-color: #ffffff;
+}
+
+.search-form button {
+  padding: 6px 14px;
+  border: 1px solid #1f5f8b;
+  border-radius: 6px;
+  font-family: Mulish, Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #1f5f8b;
+}
+
+.cart-link {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 700;
+  text-decoration: none;
+  background-color: #ffd23f;
+  color: #1c2a36;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.product-card {
+  flex: 1 1 260px;
+  padding: 16px;
+  border: 1px solid #d3dde6;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.product-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.product-name {
+  margin: 12px 0 6px;
+  font-size: 1.15rem;
+}
+
+.product-desc {
+  margin: 0 0 8px;
+}
+
+.product-price {
+  margin: 0;
+  font-weight: 700;
+  color: #1f5f8b;
+}
+
+.site-footer {
+  margin-top: 40px;
+  padding: 24px;
+  border-top: 1px solid #d3dde6;
+  background-color: #ffffff;
+}
+
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.footer-col {
+  flex: 1 1 220px;
+}
+
+.footer-col ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-col a {
+  color: #1f5f8b;
+}
+
+.copyright {
+  margin: 20px 0 0;
+  font-size: 0.9rem;
+  color: #1c2a36;
+}
